@@ -1,0 +1,12 @@
+{
+  "name": "68gb-api",
+  "version": "1.0.0",
+  "description": "API 68GB: latest, 20 history, health",
+  "main": "68.js",
+  "scripts": {
+    "start": "node 68.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
